@@ -24,6 +24,7 @@
 7. Stats/items/names/spells must use the locked blobs.
 8. Do not recolor, "improve", or regenerate a locked blob without a new verified capture.
 9. Job `0x0D` must have no White links (`0x09FE04 = FF`, `0x0A7FC9 = FF`) and actor `0x13` must map to job `0x0D` (`0x1089A4 = 0D FF`).
+10. Every slot assigned Golbez must use fashion code `0` (normal CHR bank + normal job palette). Never give Golbez an alternate palette.
 
 ## Locked data regions
 
@@ -164,3 +165,4 @@ If the locked result must change intentionally:
 | Level-up behavior wrong | wrong level pointer/level-up blob |
 | Golbez appears as Mini out of party | actor `0x13` family row points at job `0x0E` (sprite `0x0E` = Mini) instead of `0x0D` |
 | White magic entry remains in menu | job `0x0D` White links not cleared (`0x09FE04` / `0x0A7FC9`) |
+| Golbez has different palettes in different slots | fashion code for actor `0x13` is not `0`; see `FIXED_FASHION_CODES` in `character_rando.py` |
