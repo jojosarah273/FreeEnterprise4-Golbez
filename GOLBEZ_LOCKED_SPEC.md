@@ -7,8 +7,8 @@
 | Item | Value |
 |---|---|
 | ROM | `golbez_exact_playable.sfc` |
-| SHA-1 | `8c59e63752df81720f097f36fcf31cc533ac8bf2` |
-| SHA-256 | `92003bd0ad4df9621927bdc1c5e187c4022be5206e94863389583be13de15b7e` |
+| SHA-1 | `58f9f9af67e987a4d2fae644961f34a2eb3d15fa` |
+| SHA-256 | `b6ea8f7a64a215156ae9d1fd6204fdbbefd9ecf2e57e4b437050e1f55b862d1f` |
 | Flags | `Onone Kmain Pnone Crelaxed/only:cecil,golbez/Cstart:golbez Tvanilla Svanilla Bvanilla Evanilla Gnone/-vanilla:fashion` |
 | Quickstart | yes |
 | Verifier | `python3 verify_golbez_lock.py` |
@@ -26,7 +26,7 @@
 9. Job `0x0D` must have no White links (`0x09FE04 = FF`, `0x0A7FC9 = FF`) and actor `0x13` must map to job `0x0D` (`0x1089A4 = 0D FF`).
 10. Every slot assigned Golbez must use fashion code `0` (normal CHR bank + normal job palette). Never give Golbez an alternate palette.
 11. Golbez must be able to equip all rings and the Zeus Gauntlet. The shared equip chart for `Strength`/`Zeus` (`0x7A556`) must keep job `0x0D` enabled.
-12. Paladin Cecil must use palette slot 4 (`0x0AB303 = 04`) containing the vanilla `pc3` colors at `0x068040`; Golbez keeps the locked blue palette in `pc3` at `0x068030`.
+12. Paladin Cecil must use palette slot 7 (`0x0AB303 = 07`) containing the vanilla `pc3` colors at `0x068070`; Golbez keeps the locked blue palette in `pc3` at `0x068030`. Palette 4 (`0x068040`) must remain the Enterprise airship palette.
 
 ## Locked data regions
 
@@ -65,8 +65,9 @@ behave correctly. They are applied from `LOCKED_MANIFEST.json` by
 | `job_0d_spellset_white` | `0x09FE04` | `FF` | Remove White from playable job `0x0D` |
 | `job_0d_menu_white` | `0x0A7FC9` | `FF` | Remove the menu's White magic entry |
 | `actor_family_golbez` | `0x1089A4` | `0D FF` | Actor `0x13` dynamic field sprite -> job `0x0D` (locked Golbez map sheet) |
-| `player_palette_pcecil` | `0x0AB303` | `04` | Paladin Cecil (job `0x09`) uses palette slot 4 |
-| `palette4_pcecil` | `0x068040` | `000000001F3F5B26BD108F6D7B339412` | Palette 4 contains vanilla Paladin Cecil colors |
+| `player_palette_pcecil` | `0x0AB303` | `07` | Paladin Cecil (job `0x09`) uses palette slot 7 |
+| `palette7_pcecil` | `0x068070` | `000000001F3F5B26BD108F6D7B339412` | Palette 7 contains vanilla Paladin Cecil colors |
+| `palette4_enterprise` | `0x068040` | `00000000FF7F7F027F027901FF2F4A29` | Palette 4 remains the Enterprise airship palette |
 
 ## Locked vanilla regions
 
@@ -136,7 +137,7 @@ Expected:
 ```text
 PASS: reference blobs match LOCKED_MANIFEST.json
 PASS: <rom> contains every locked Golbez region
-PASS: exact reference build sha1 8c59e63752df81720f097f36fcf31cc533ac8bf2
+PASS: exact reference build sha1 58f9f9af67e987a4d2fae644961f34a2eb3d15fa
 ```
 
 ## Change protocol
@@ -171,4 +172,5 @@ If the locked result must change intentionally:
 | White magic entry remains in menu | job `0x0D` White links not cleared (`0x09FE04` / `0x0A7FC9`) |
 | Golbez has different palettes in different slots | fashion code for actor `0x13` is not `0`; see `FIXED_FASHION_CODES` in `character_rando.py` |
 | Golbez cannot equip Strength Ring or Zeus Gauntlet | shared equip chart `0x7A556` is missing the job `0x0D` bit |
-| Paladin Cecil has Golbez-blue field colors | `PlayerPalTbl` for job `0x09` does not point at palette 4, or palette 4 is not the vanilla `pc3` copy |
+| Paladin Cecil has Golbez-blue field colors | `PlayerPalTbl` for job `0x09` does not point at palette 7, or palette 7 is not the vanilla `pc3` copy |
+| Enterprise airship has wrong colors | palette 4 (`0x068040`) is not the vanilla Enterprise palette |
