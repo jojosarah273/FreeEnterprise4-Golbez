@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 REF = ROOT / "golbez_reference"
 MANIFEST = REF / "LOCKED_MANIFEST.json"
-EXPECTED_BUILD_SHA1 = "b85c57cec0259c56ee80f89d386528602752bfe4"
+EXPECTED_BUILD_SHA1 = "ed0df8410944521947e4c3ef9f87ef387930dd15"
 
 
 def sha256(data: bytes) -> str:

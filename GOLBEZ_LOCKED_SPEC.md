@@ -7,8 +7,8 @@
 | Item | Value |
 |---|---|
 | ROM | `golbez_exact_playable.sfc` |
-| SHA-1 | `b85c57cec0259c56ee80f89d386528602752bfe4` |
-| SHA-256 | `b0b0f3a83298db895e9f8b1747d136eefcf4f7643c560d8211d180c5c0ebbe25` |
+| SHA-1 | `ed0df8410944521947e4c3ef9f87ef387930dd15` |
+| SHA-256 | `cad902ad90aa987dc69ea8dae5955083aee81e3011d6c6b44f6928c4afbd52e5` |
 | Flags | `Onone Kmain Pnone Crelaxed/only:cecil,golbez/Cstart:golbez Tvanilla Svanilla Bvanilla Evanilla Gnone/-vanilla:fashion` |
 | Quickstart | yes |
 | Verifier | `python3 verify_golbez_lock.py` |
@@ -25,6 +25,7 @@
 8. Do not recolor, "improve", or regenerate a locked blob without a new verified capture.
 9. Job `0x0D` must have no White links (`0x09FE04 = FF`, `0x0A7FC9 = FF`) and actor `0x13` must map to job `0x0D` (`0x1089A4 = 0D FF`).
 10. Every slot assigned Golbez must use fashion code `0` (normal CHR bank + normal job palette). Never give Golbez an alternate palette.
+11. Golbez must be able to equip all rings and the Zeus Gauntlet. The shared equip chart for `Strength`/`Zeus` (`0x7A556`) must keep job `0x0D` enabled.
 
 ## Locked data regions
 
@@ -132,7 +133,7 @@ Expected:
 ```text
 PASS: reference blobs match LOCKED_MANIFEST.json
 PASS: <rom> contains every locked Golbez region
-PASS: exact reference build sha1 b85c57cec0259c56ee80f89d386528602752bfe4
+PASS: exact reference build sha1 ed0df8410944521947e4c3ef9f87ef387930dd15
 ```
 
 ## Change protocol
@@ -166,3 +167,4 @@ If the locked result must change intentionally:
 | Golbez appears as Mini out of party | actor `0x13` family row points at job `0x0E` (sprite `0x0E` = Mini) instead of `0x0D` |
 | White magic entry remains in menu | job `0x0D` White links not cleared (`0x09FE04` / `0x0A7FC9`) |
 | Golbez has different palettes in different slots | fashion code for actor `0x13` is not `0`; see `FIXED_FASHION_CODES` in `character_rando.py` |
+| Golbez cannot equip Strength Ring or Zeus Gauntlet | shared equip chart `0x7A556` is missing the job `0x0D` bit |
