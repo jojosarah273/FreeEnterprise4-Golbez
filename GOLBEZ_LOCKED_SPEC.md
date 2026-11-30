@@ -14,8 +14,8 @@ remain stable.
 | Item | Value |
 |---|---|
 | ROM | `golbez_exact_playable.sfc` |
-| SHA-1 | `82a051ed1b1d034d1100367a852bcfe52a90d0bf` |
-| SHA-256 | `ccc0bc442553d29d15436a246797cc759672d89834888ccfd418d7b85bdb507d` |
+| SHA-1 | `fde2b6681dacf69b3030d433c62c2849fd5f4d14` |
+| SHA-256 | `18326bbae0f93fd02355a35fc35d06d6ee912b9b114697acf50a973feb4512d2` |
 | Flags | `Onone Kmain Pnone Crelaxed/only:cecil,golbez/Cstart:golbez Tvanilla Svanilla Bvanilla Evanilla Gnone/-vanilla:fashion` |
 | Quickstart | yes |
 | Verifier | `python3 verify_golbez_lock.py` |
@@ -35,6 +35,7 @@ remain stable.
 11. Golbez must be able to equip all rings and the Zeus Gauntlet. The shared equip chart for `Strength`/`Zeus` (`0x7A556`) must keep job `0x0D` enabled.
 12. Paladin Cecil must use `pc0` (`0x0AB303 = 00`). This is an approximation using the closest existing character palette; all eight map palettes remain vanilla except `pc3` (Golbez).
 13. Golbez’s level-up pointer must point at `levelup_G.bin` (`0x7B524 = 6F C3`), not FuSoYa’s level-50 pointer. The custom table must keep Cecil’s EXP thresholds at matching levels.
+14. White Robe must use the dedicated chart at `0x7A56A` (`2C 03`); Golbez must not be able to equip it. Staves that share the old chart must remain unaffected.
 
 ## Locked data regions
 
@@ -145,7 +146,7 @@ Expected:
 ```text
 PASS: reference blobs match LOCKED_MANIFEST.json
 PASS: <rom> contains every locked Golbez region
-PASS: exact reference build sha1 82a051ed1b1d034d1100367a852bcfe52a90d0bf
+PASS: exact reference build sha1 fde2b6681dacf69b3030d433c62c2849fd5f4d14
 ```
 
 ## Change protocol
@@ -181,3 +182,4 @@ If the locked result must change intentionally:
 | Golbez has different palettes in different slots | fashion code for actor `0x13` is not `0`; see `FIXED_FASHION_CODES` in `character_rando.py` |
 | Golbez cannot equip Strength Ring or Zeus Gauntlet | shared equip chart `0x7A556` is missing the job `0x0D` bit |
 | Paladin Cecil is black or Golbez-blue | `PlayerPalTbl` for job `0x09` is not `00` (`pc0`) |
+| Golbez can equip White Robe | White Robe no longer points at chart 13 or chart 13 has the job `0x0D` bit set |

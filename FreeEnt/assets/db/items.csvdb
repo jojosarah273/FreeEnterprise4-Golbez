@@ -146,7 +146,7 @@ code,const,name,spoilername,category,subtype,j,flag,tier,shopoverride,price,thro
 0x90,#item.WizardArmor,[shirt]Wizard,Wizard Robe,armor,robe,,,4,,11000,,,,,"crydia,tellah,rosa,palom,porom,pcecil,arydia,golbez"
 0x91,#item.BlackRobe,[shirt]Black,Black Shirt,armor,robe,,,5,,20000,,,,,"crydia,tellah,palom,arydia,golbez"
 0x92,#item.Sorcerer,[shirt]Sorcerer,Sorcerer Robe,armor,robe,,,5,,30000,,,,,"crydia,tellah,rosa,palom,porom,pcecil,arydia,golbez"
-0x93,#item.WhiteRobe,[shirt]White,White Shirt,armor,robe,,,7,,85000,,,,,"crydia,tellah,rosa,porom,pcecil,golbez"
+0x93,#item.WhiteRobe,[shirt]White,White Shirt,armor,robe,,,7,,85000,,,,,"crydia,tellah,rosa,porom,pcecil"
 0x94,#item.PowerRobe,[shirt]Power,Power Shirt,armor,robe,,,6,,70000,,,,,"kain,crydia,tellah,edward,rosa,yang,palom,porom,pcecil,cid,arydia,edge,golbez"
 0x95,#item.Heroine,[shirt]Heroine,Heroine Armor,armor,robe,,,5,,40000,,,,,"crydia,rosa,porom,arydia"
 0x96,#item.Prisoner,[shirt]Prisoner,Prisoner Clothes,armor,robe,,,1,,70,,,,,"kain,crydia,tellah,edward,rosa,yang,palom,porom,pcecil,cid,arydia,edge,golbez"

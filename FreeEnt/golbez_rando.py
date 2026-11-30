@@ -12,8 +12,8 @@ def apply(env):
         (32, '#Psych'),
         (35, '#Drain'),
         (42, '#Quake'),
-        (55, '#Nuke'),
-        (60, '#Meteo'),
+        (55, '#Meteo'),
+        (60, '#Nuke'),
     ]
     learned_text = '\n        '.join(f'{level} {spell}' for level, spell in learned_black)
     env.add_scripts(
