@@ -14,8 +14,8 @@ remain stable.
 | Item | Value |
 |---|---|
 | ROM | `golbez_exact_playable.sfc` |
-| SHA-1 | `9d16693072a7f9227817adc66338b4481428aa15` |
-| SHA-256 | `8aee84d2918f794271dc3e69904d85126c4f3a46433ead8e01790614d26c311f` |
+| SHA-1 | `93468d1e8463dd87040fd3269895b90030429782` |
+| SHA-256 | `3dc68665b832d78cfaaa3a0625a212da7ac8d746cce9f6979af7132fb70433c5` |
 | Flags | `Onone Kmain Pnone Crelaxed/only:cecil,golbez/Cstart:golbez Tvanilla Svanilla Bvanilla Evanilla Gnone/-vanilla:fashion` |
 | Quickstart | yes |
 | Verifier | `python3 verify_golbez_lock.py` |
@@ -77,7 +77,9 @@ initial-equipment row give him a deliberately incomplete base kit:
 
 The initial-equipment row at `0x7AB00 + 18*7` is `6F 83 00 17 00 00 00`.
 Do not restore the old Wizard Hat / Sorcerer Robe / Diamond Ring / Abyss
-starter set.
+starter set. Also audit the other initial-equipment rows: none may reference
+the repurposed Void/Abyss item IDs, or a character can spawn with gear they
+cannot equip.
 
 ## Void and Abyss equipment
 
@@ -190,7 +192,7 @@ Expected:
 ```text
 PASS: reference blobs match LOCKED_MANIFEST.json
 PASS: <rom> contains every locked Golbez region
-PASS: exact reference build sha1 9d16693072a7f9227817adc66338b4481428aa15
+PASS: exact reference build sha1 93468d1e8463dd87040fd3269895b90030429782
 ```
 
 ## Change protocol
