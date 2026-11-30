@@ -7,8 +7,8 @@
 | Item | Value |
 |---|---|
 | ROM | `golbez_exact_playable.sfc` |
-| SHA-1 | `c58a2203be0308063a5c7a74d488c9b948f00336` |
-| SHA-256 | `ed0f45e7984071ea2762722b4fa359c90fe00eafd0279813c6cb7ebe79604c0d` |
+| SHA-1 | `1942922c8800a86c1256658860af1652b1ea4f07` |
+| SHA-256 | `f0a09f90fcc8bc186e4edb0e5e489a5d0c2e61e3af1a3f7851eb2809afd5fa23` |
 | Flags | `Onone Kmain Pnone Crelaxed/only:cecil,golbez/Cstart:golbez Tvanilla Svanilla Bvanilla Evanilla Gnone/-vanilla:fashion` |
 | Quickstart | yes |
 | Verifier | `python3 verify_golbez_lock.py` |
@@ -27,6 +27,7 @@
 10. Every slot assigned Golbez must use fashion code `0` (normal CHR bank + normal job palette). Never give Golbez an alternate palette.
 11. Golbez must be able to equip all rings and the Zeus Gauntlet. The shared equip chart for `Strength`/`Zeus` (`0x7A556`) must keep job `0x0D` enabled.
 12. Paladin Cecil must use `pc0` (`0x0AB303 = 00`). This is an approximation using the closest existing character palette; all eight map palettes remain vanilla except `pc3` (Golbez).
+13. Golbez’s level-up pointer must point at `levelup_G.bin` (`0x7B524 = 6F C3`), not FuSoYa’s level-50 pointer. The custom table must keep Cecil’s EXP thresholds at matching levels.
 
 ## Locked data regions
 
@@ -41,11 +42,11 @@ All addresses are ROM offsets in the generated 2 MB ROM.
 | `working_portrait_pal.bin` | `0x0687A0` | `0x30` | Portrait palette bank |
 | `working_map_pal.bin` | `0x068030` | `0x10` | Map sprite palette |
 | `working_map_pal_dup.bin` | `0x0680E0` | `0x10` | Duplicate map palette slot |
-| `levelptr_G.bin` | `0x07B524` | `0x02` | Level-up pointer (`67 C2`) |
+| `levelptr_G.bin` | `0x07B524` | `0x02` | Level-up pointer to custom Golbez table (`6F C3`) |
 | `charitem_G.bin` | `0x079070` | `0x1B90` | Items, equipment, names, char props |
 | `item_name_G.bin` | `0x078276` | `0x09` | Abyss/custom item name text |
 | `spells_G.bin` | `0x07C700` | `0x220` | Learned/initial spell lists |
-| `levelup_G.bin` | `0x07C400` | `0x100` | Level-up area (`FF` = unused) |
+| `levelup_G.bin` | `0x07C400` | `0x100` | Custom Golbez level table, levels 30–69 |
 | `stats_G.bin` | `0x07AA80` | `0x20` | Golbez stats |
 
 Also:
@@ -99,8 +100,10 @@ Decoded:
 
 Level-up:
 
-- `0x7B524` = `67 C2`
-- `0x7C400:0x7C500` = `FF` (unused)
+- `0x7B524` = `6F C3` (points to the custom table at `0x7C400`)
+- `0x7C400:0x7C500` is the custom Golbez table for levels 30–69.
+- EXP thresholds match Paladin Cecil at the same level (so level 50→51 costs the same ~63,917 EXP).
+- HP/MP/stat growth uses Cecil’s records for levels 30–49 and FuSoYa’s records for levels 50–69.
 
 ## Names, spells, equipment
 
@@ -135,7 +138,7 @@ Expected:
 ```text
 PASS: reference blobs match LOCKED_MANIFEST.json
 PASS: <rom> contains every locked Golbez region
-PASS: exact reference build sha1 c58a2203be0308063a5c7a74d488c9b948f00336
+PASS: exact reference build sha1 1942922c8800a86c1256658860af1652b1ea4f07
 ```
 
 ## Change protocol
@@ -165,7 +168,7 @@ If the locked result must change intentionally:
 | Portrait wrong | wrong portrait/portrait-palette blob |
 | Only Cecil playable | wrong flags; use `only:cecil,golbez/Cstart:golbez` |
 | Stats/spells/equipment wrong | locked data overridden after generation |
-| Level-up behavior wrong | wrong level pointer/level-up blob |
+| Level-up behavior wrong | wrong level pointer/level-up blob; Golbez must read the custom table at `0x7C400` |
 | Golbez appears as Mini out of party | actor `0x13` family row points at job `0x0E` (sprite `0x0E` = Mini) instead of `0x0D` |
 | White magic entry remains in menu | job `0x0D` White links not cleared (`0x09FE04` / `0x0A7FC9`) |
 | Golbez has different palettes in different slots | fashion code for actor `0x13` is not `0`; see `FIXED_FASHION_CODES` in `character_rando.py` |
