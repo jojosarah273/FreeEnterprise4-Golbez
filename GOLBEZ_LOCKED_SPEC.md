@@ -14,8 +14,8 @@ remain stable.
 | Item | Value |
 |---|---|
 | ROM | `golbez_exact_playable.sfc` |
-| SHA-1 | `2c7c52702270ee10ace0a6623895c51326ae73f8` |
-| SHA-256 | `eeced1da6a83a75b539b231462addedcfba38e3c0c307634bae708449c78d541` |
+| SHA-1 | `9d16693072a7f9227817adc66338b4481428aa15` |
+| SHA-256 | `8aee84d2918f794271dc3e69904d85126c4f3a46433ead8e01790614d26c311f` |
 | Flags | `Onone Kmain Pnone Crelaxed/only:cecil,golbez/Cstart:golbez Tvanilla Svanilla Bvanilla Evanilla Gnone/-vanilla:fashion` |
 | Quickstart | yes |
 | Verifier | `python3 verify_golbez_lock.py` |
@@ -66,8 +66,8 @@ Also:
 
 ## Base equipment
 
-When Golbez is recruited, the `actor(#Fusoya)` block gives him a deliberately
-incomplete base kit:
+When Golbez is recruited, both the `actor(#Fusoya)` block and the actor-0x13
+initial-equipment row give him a deliberately incomplete base kit:
 
 - right hand: Darkness Sword
 - head: Darkness Helm
@@ -75,8 +75,9 @@ incomplete base kit:
 - arms: empty
 - left hand: empty
 
-Do not restore the old Wizard Hat / Sorcerer Robe / Diamond Ring / Abyss starter
-set.
+The initial-equipment row at `0x7AB00 + 18*7` is `6F 83 00 17 00 00 00`.
+Do not restore the old Wizard Hat / Sorcerer Robe / Diamond Ring / Abyss
+starter set.
 
 ## Void and Abyss equipment
 
@@ -189,7 +190,7 @@ Expected:
 ```text
 PASS: reference blobs match LOCKED_MANIFEST.json
 PASS: <rom> contains every locked Golbez region
-PASS: exact reference build sha1 2c7c52702270ee10ace0a6623895c51326ae73f8
+PASS: exact reference build sha1 9d16693072a7f9227817adc66338b4481428aa15
 ```
 
 ## Change protocol
