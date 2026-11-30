@@ -14,8 +14,8 @@ remain stable.
 | Item | Value |
 |---|---|
 | ROM | `golbez_exact_playable.sfc` |
-| SHA-1 | `fde2b6681dacf69b3030d433c62c2849fd5f4d14` |
-| SHA-256 | `18326bbae0f93fd02355a35fc35d06d6ee912b9b114697acf50a973feb4512d2` |
+| SHA-1 | `7db5c71722a812bab844ede145481b269461d0c8` |
+| SHA-256 | `ff2732496a2a2be1f96ed8c0f0b85a1bbd9e5d30f9e15fd6f9c34fc1b8161389` |
 | Flags | `Onone Kmain Pnone Crelaxed/only:cecil,golbez/Cstart:golbez Tvanilla Svanilla Bvanilla Evanilla Gnone/-vanilla:fashion` |
 | Quickstart | yes |
 | Verifier | `python3 verify_golbez_lock.py` |
@@ -36,6 +36,7 @@ remain stable.
 12. Paladin Cecil must use `pc0` (`0x0AB303 = 00`). This is an approximation using the closest existing character palette; all eight map palettes remain vanilla except `pc3` (Golbez).
 13. Golbez’s level-up pointer must point at `levelup_G.bin` (`0x7B524 = 6F C3`), not FuSoYa’s level-50 pointer. The custom table must keep Cecil’s EXP thresholds at matching levels.
 14. White Robe must use the dedicated chart at `0x7A56A` (`2C 03`); Golbez must not be able to equip it. Staves that share the old chart must remain unaffected.
+15. Golbez equipment policy: swords (including dark swords), axes, dark heavy armor/helm/gauntlets/shield, rings, and Zeus Gauntlet are allowed. Rods, staves, bows, arrows, hammers, spears, and daggers are denied. Do not restore those equip-chart bits.
 
 ## Locked data regions
 
@@ -146,7 +147,7 @@ Expected:
 ```text
 PASS: reference blobs match LOCKED_MANIFEST.json
 PASS: <rom> contains every locked Golbez region
-PASS: exact reference build sha1 fde2b6681dacf69b3030d433c62c2849fd5f4d14
+PASS: exact reference build sha1 7db5c71722a812bab844ede145481b269461d0c8
 ```
 
 ## Change protocol
@@ -183,3 +184,4 @@ If the locked result must change intentionally:
 | Golbez cannot equip Strength Ring or Zeus Gauntlet | shared equip chart `0x7A556` is missing the job `0x0D` bit |
 | Paladin Cecil is black or Golbez-blue | `PlayerPalTbl` for job `0x09` is not `00` (`pc0`) |
 | Golbez can equip White Robe | White Robe no longer points at chart 13 or chart 13 has the job `0x0D` bit set |
+| Golbez can equip rods/staves/bows/arrows again | equip-chart bits in charts 2/10/11/12/19/22/29 were restored |
