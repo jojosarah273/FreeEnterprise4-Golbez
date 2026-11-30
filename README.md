@@ -2,7 +2,7 @@
 
 A Golbez-focused fork of [FreeEnterprise4](https://github.com/HungryTenor/FreeEnterprise4), the open-source randomizer for **Final Fantasy IV (US)**.
 
-The goal of this fork is to make **Golbez a real playable character in place of FuSoYa**, with exact battle graphics, field sprite, portrait, stats, spells, equipment, names, and objectives.
+The goal of this fork is to make **Golbez a real playable character in place of FuSoYa**, with exact battle graphics, field sprite, portrait, stats, spells, equipment, names, and objectives. The in-game title/ending version label reads **4.6.0-Golbez**.
 
 ## No ROMs are included
 

@@ -2,13 +2,20 @@
 
 **Status: locked.** This is the authoritative specification for the Golbez replacement. Do not change these regions casually.
 
+## Version label
+
+In-game title/ending text displays **`4.6.0-Golbez`** via
+`version.DISPLAY_VERSION_STR`. The internal `version.VERSION_STR` remains
+`4.6.0.open` so seed derivation, binary flag compatibility, and metadata
+remain stable.
+
 ## Canonical build
 
 | Item | Value |
 |---|---|
 | ROM | `golbez_exact_playable.sfc` |
-| SHA-1 | `1942922c8800a86c1256658860af1652b1ea4f07` |
-| SHA-256 | `f0a09f90fcc8bc186e4edb0e5e489a5d0c2e61e3af1a3f7851eb2809afd5fa23` |
+| SHA-1 | `82a051ed1b1d034d1100367a852bcfe52a90d0bf` |
+| SHA-256 | `ccc0bc442553d29d15436a246797cc759672d89834888ccfd418d7b85bdb507d` |
 | Flags | `Onone Kmain Pnone Crelaxed/only:cecil,golbez/Cstart:golbez Tvanilla Svanilla Bvanilla Evanilla Gnone/-vanilla:fashion` |
 | Quickstart | yes |
 | Verifier | `python3 verify_golbez_lock.py` |
@@ -138,7 +145,7 @@ Expected:
 ```text
 PASS: reference blobs match LOCKED_MANIFEST.json
 PASS: <rom> contains every locked Golbez region
-PASS: exact reference build sha1 1942922c8800a86c1256658860af1652b1ea4f07
+PASS: exact reference build sha1 82a051ed1b1d034d1100367a852bcfe52a90d0bf
 ```
 
 ## Change protocol
