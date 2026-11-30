@@ -14,8 +14,8 @@ remain stable.
 | Item | Value |
 |---|---|
 | ROM | `golbez_exact_playable.sfc` |
-| SHA-1 | `7db5c71722a812bab844ede145481b269461d0c8` |
-| SHA-256 | `ff2732496a2a2be1f96ed8c0f0b85a1bbd9e5d30f9e15fd6f9c34fc1b8161389` |
+| SHA-1 | `595d8bc24ca664e34921bc837e272f87dc3e3f6f` |
+| SHA-256 | `746f764de6270b8a3c0a2cd9fe587aff6e500ec9bfa940d5dd6f6e79264b5d6e` |
 | Flags | `Onone Kmain Pnone Crelaxed/only:cecil,golbez/Cstart:golbez Tvanilla Svanilla Bvanilla Evanilla Gnone/-vanilla:fashion` |
 | Quickstart | yes |
 | Verifier | `python3 verify_golbez_lock.py` |
@@ -63,6 +63,20 @@ Also:
 ```text
 0x0AB307 = 0x03
 ```
+
+## Base equipment
+
+When Golbez is recruited, the `actor(#Fusoya)` block gives him a deliberately
+incomplete base kit:
+
+- right hand: Darkness Sword
+- head: Darkness Helm
+- body: Darkness Armor
+- arms: empty
+- left hand: empty
+
+Do not restore the old Wizard Hat / Sorcerer Robe / Diamond Ring / Abyss starter
+set.
 
 ## Non-blob Golbez patches
 
@@ -147,7 +161,7 @@ Expected:
 ```text
 PASS: reference blobs match LOCKED_MANIFEST.json
 PASS: <rom> contains every locked Golbez region
-PASS: exact reference build sha1 7db5c71722a812bab844ede145481b269461d0c8
+PASS: exact reference build sha1 595d8bc24ca664e34921bc837e272f87dc3e3f6f
 ```
 
 ## Change protocol
