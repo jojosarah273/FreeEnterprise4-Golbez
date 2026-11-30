@@ -233,9 +233,31 @@ class ItemReward(Reward):
     def encode(self):
         encoding = super().encode()
         if type(self.item) is str:
-            return [databases.get_items_dbview().find_one(lambda it: it.const == self.item).code, encoding[1]]
+            return [item_code(self.item), encoding[1]]
         else:
             return encoding
+
+
+# Two moon-boss reward slots both hold a Ribbon: they need DISTINCT names to stay distinct
+# keys in MOON_BOSS_ITEMS (Reward compares by item), but only one Ribbon exists in the item
+# database. Resolve the pseudo-consts to the real Ribbon item while keeping the keys distinct.
+_ITEM_CONST_ALIASES = {
+    '#item.Ribbon_1': '#item.Ribbon',
+    '#item.Ribbon_2': '#item.Ribbon',
+}
+
+
+def item_code(const):
+    """Item code for a const name, resolving pseudo-consts used as reward keys."""
+    wanted = _ITEM_CONST_ALIASES.get(const, const)
+    entry = databases.get_items_dbview().find_one(lambda it: it.const == wanted)
+    if entry is None:
+        raise RuntimeError(
+            f"item database has no entry for {const!r}"
+            + (f" (aliased to {wanted!r})" if wanted != const else "")
+        )
+    return entry.code
+
 
 def KeyItemReward(item):
     return ItemReward(item, True)
