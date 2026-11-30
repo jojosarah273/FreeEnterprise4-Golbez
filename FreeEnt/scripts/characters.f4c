@@ -73,7 +73,7 @@ actor(#Tellah3)
     right hand #Staff 
     left hand #NoWeapon 
     head #NoWeapon
-    body #LeatherArmor
+    body #Cloth
     arms #NoWeapon    
 // %end%
 }

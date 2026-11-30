@@ -31,7 +31,7 @@ code,const,name,spoilername,category,subtype,j,flag,tier,shopoverride,price,thro
 0x1D,#item.IceBrand,[sword]IceBrand,Ice Brand,weapon,sword,,,4,,26000,,yes,,,"kain,pcecil,golbez"
 0x1E,#item.Defense,[sword]Defense,Defense Sword,weapon,sword,,,6,,98000,yes,yes,,,"kain,pcecil,golbez"
 0x1F,#item.DrainSword,[sword]Drain,Drain Sword,weapon,sword,,,3,,5000,yes,yes,,,"kain,pcecil,golbez"
-0x20,#item.Ancient,[sword]Ancient,Ancient Sword,weapon,sword,,,1,,3000,yes,yes,,,"kain,pcecil,golbez"
+0x20,#item.AbyssSword,[darksword]Abyss,Abyss Sword,weapon,darksword,,,8,,190000,,yes,,,"dkcecil,golbez"
 0x21,#item.Sleep,[sword]Slumber,Slumber Sword,weapon,sword,,,3,,6000,yes,yes,,,"kain,pcecil,golbez"
 0x22,#item.MedusaSword,[sword]Medusa,Medusa Sword,weapon,sword,,D,,,18000,yes,yes,,,"kain,pcecil,golbez"
 0x23,#item.Spear,[spear]Spear,Spear,weapon,spear,,,1,,60,,yes,,,kain
@@ -60,7 +60,7 @@ code,const,name,spoilername,category,subtype,j,flag,tier,shopoverride,price,thro
 0x3A,#item.Ogre,[axe]Ogre,Ogre Axe,weapon,axe,,,4,,45000,,yes,,,"kain,pcecil,cid,golbez"
 0x3B,#item.SilverDagger,[knife]Silver,Silver Dagger,weapon,dagger,,,2,,3000,yes,yes,,,"kain,crydia,edward,palom,pcecil,arydia,edge"
 0x3C,#item.Dancing,[knife]Dancing,Dancing Dagger,weapon,dagger,,,3,,5000,yes,yes,,,"kain,crydia,edward,palom,pcecil,arydia,edge"
-0x3D,#item.SilverSword,[sword]Silver,Silver Sword,weapon,sword,,,2,,6000,,yes,,,"kain,pcecil,golbez"
+0x3D,#item.VoidSword,[darksword]Void,Void Sword,weapon,darksword,,,6,,80000,,yes,,,"dkcecil,golbez"
 0x3E,#item.Spoon,[knife]Spoon,Spoon,weapon,dagger,,K,,,10000,yes,yes,,,
 0x3F,#item.CrystalSword,[lightsword]Crystal,Crystal Sword,weapon,lightsword,,,8,,215000,,yes,,,pcecil
 0x40,#item.Shuriken,[shuriken]Shuriken,Shuriken,weapon,star,,,3,,5000,yes,yes,yes,,
@@ -108,11 +108,11 @@ code,const,name,spoilername,category,subtype,j,flag,tier,shopoverride,price,thro
 0x6A,#item.SamuraiShield,[shield]Samurai,Samurai Shield,armor,shield,,,4,,20000,,yes,,,"kain,pcecil,cid"
 0x6B,#item.DragoonShield,[shield]Dragoon,Dragoon Shield,armor,shield,,,4,,25000,,,,,"kain,pcecil,cid"
 0x6C,#item.CrystalShield,[shield]Crystal,Crystal Shield,armor,shield,,,5,,35000,,,,,pcecil
-0x6D,#item.IronHelm,[helmet]Iron,Iron Helm,armor,helmet,,,1,,150,,yes,,,"kain,pcecil,cid"
+0x6D,#item.AbyssHelm,[helmet]Abyss,Abyss Helm,armor,helmet,,,5,,35000,,yes,,,"dkcecil,golbez"
 0x6E,#item.ShadowHelm,[helmet]Shadow,Shadow Helm,armor,helmet,,,1,,360,,yes,,,dkcecil,golbez
 0x6F,#item.DarknessHelm,[helmet]Darkness,Darkness Helm,armor,helmet,,,1,,640,,yes,,,dkcecil,golbez
 0x70,#item.BlackHelm,[helmet]Black,Black Helm,armor,helmet,,,1,,980,,yes,,,dkcecil
-0x71,#item.PaladinHelm,[helmet]Paladin,Paladin Helm,armor,helmet,,,1,,4000,,yes,,,pcecil
+0x71,#item.VoidHelm,[helmet]Void,Void Helm,armor,helmet,,,4,,10000,,yes,,,"dkcecil,golbez"
 0x72,#item.SilverHelm,[helmet]Silver,Silver Helm,armor,helmet,,,2,,3000,,yes,,,"kain,pcecil,cid"
 0x73,#item.DiamondHelm,[helmet]Diamond,Diamond Helm,armor,helmet,,,3,,10000,,,,,"kain,pcecil,cid"
 0x74,#item.SamuraiHelm,[helmet]Samurai,Samurai Helm,armor,helmet,,,4,,15000,,,,,"kain,pcecil,cid,edge"
@@ -141,8 +141,8 @@ code,const,name,spoilername,category,subtype,j,flag,tier,shopoverride,price,thro
 0x8B,#item.DragonArmor,[armor]Dragoon,Dragoon Armor,armor,armor,,,5,,30000,,,,,"kain,pcecil,cid"
 0x8C,#item.CrystalArmor,[armor]Crystal,Crystal Armor,armor,armor,,,5,,65000,,,,,pcecil
 0x8D,#item.Cloth,[shirt]Cloth,Cloth Armor,armor,robe,,,1,,50,,,,,"kain,crydia,tellah,edward,rosa,yang,palom,porom,pcecil,cid,arydia,edge,golbez"
-0x8E,#item.LeatherArmor,[shirt]Leather,Leather Armor,armor,robe,,,1,,200,,,,,"kain,crydia,tellah,edward,rosa,yang,palom,porom,pcecil,cid,arydia,edge,golbez"
-0x8F,#item.GaeaArmor,[shirt]Gaea,Gaea Robe,armor,robe,,,2,,2000,,,,,"crydia,tellah,rosa,palom,porom,pcecil,arydia,golbez"
+0x8E,#item.VoidArmor,[armor]Void,Void Armor,armor,armor,,,4,,25000,,yes,,,"dkcecil,golbez"
+0x8F,#item.AbyssArmor,[armor]Abyss,Abyss Armor,armor,armor,,,5,,65000,,yes,,,"dkcecil,golbez"
 0x90,#item.WizardArmor,[shirt]Wizard,Wizard Robe,armor,robe,,,4,,11000,,,,,"crydia,tellah,rosa,palom,porom,pcecil,arydia,golbez"
 0x91,#item.BlackRobe,[shirt]Black,Black Shirt,armor,robe,,,5,,20000,,,,,"crydia,tellah,palom,arydia,golbez"
 0x92,#item.Sorcerer,[shirt]Sorcerer,Sorcerer Robe,armor,robe,,,5,,30000,,,,,"crydia,tellah,rosa,palom,porom,pcecil,arydia,golbez"
@@ -160,7 +160,7 @@ code,const,name,spoilername,category,subtype,j,flag,tier,shopoverride,price,thro
 0x9E,#item.DarknessGauntlet,[gauntlet]Darkness,Darkness Gauntlet,armor,gauntlet,,,1,,520,,yes,,,dkcecil,golbez
 0x9F,#item.BlackGauntlet,[gauntlet]Black,Black Gauntlet,armor,gauntlet,,,1,,800,,yes,,,dkcecil
 0xA0,#item.PaladinGauntlet,[gauntlet]Paladin,Paladin Gauntlet,armor,gauntlet,,,1,,3000,,yes,,,pcecil
-0xA1,#item.SilverGauntlet,[gauntlet]Silver,Silver Gauntlet,armor,gauntlet,,,1,,2000,,yes,,,"kain,pcecil,cid,edge"
+0xA1,#item.VoidGauntlet,[gauntlet]Void,Void Gauntlet,armor,gauntlet,,,4,,8000,,yes,,,"dkcecil,golbez"
 0xA2,#item.DiamondGauntlet,[gauntlet]Diamond,Diamond Gauntlet,armor,gauntlet,,,2,,5000,,,,,"kain,pcecil,cid"
 0xA3,#item.Zeus,[gauntlet]Zeus,Zeus Gauntlet,armor,gauntlet,,,6,,65000,,,,,"kain,yang,pcecil,cid,arydia,edge,golbez"
 0xA4,#item.SamuraiGauntlet,[gauntlet]Samurai,Samurai Gauntlet,armor,gauntlet,,,3,,10000,,,,,"kain,pcecil,cid,edge"
@@ -168,7 +168,7 @@ code,const,name,spoilername,category,subtype,j,flag,tier,shopoverride,price,thro
 0xA6,#item.CrystalGauntlet,[gauntlet]Crystal,Crystal Gauntlet,armor,gauntlet,,,5,,20000,,,,,pcecil
 0xA7,#item.IronRing,[ring]IronRing,Iron Ring,armor,ring,,,1,,100,,yes,,,"crydia,tellah,edward,rosa,yang,palom,porom,arydia,edge,golbez"
 0xA8,#item.RubyRing,[ring]RubyRing,Ruby Ring,armor,ring,,,1,,500,,,,,"kain,crydia,tellah,edward,rosa,yang,palom,porom,pcecil,cid,arydia,edge,golbez"
-0xA9,#item.SilverRing,[ring]Silver,Silver Ring,armor,ring,,,2,,2000,,yes,,,"crydia,tellah,edward,rosa,yang,palom,porom,arydia,edge,golbez"
+0xA9,#item.AbyssGauntlet,[gauntlet]Abyss,Abyss Gauntlet,armor,gauntlet,,,5,,25000,,yes,,,"dkcecil,golbez"
 0xAA,#item.Strength,[ring]Strength,Strength Ring,armor,ring,,,5,,15000,,yes,,,"kain,yang,pcecil,cid,arydia,edge,golbez"
 0xAB,#item.Rune,[ring]Rune,Rune Ring,armor,ring,,,4,,20000,,,,,"crydia,tellah,edward,rosa,yang,palom,porom,arydia,edge,golbez"
 0xAC,#item.CrystalRing,[ring]Crystal,Crystal Ring,armor,ring,,,6,,50000,,,,,"kain,crydia,tellah,edward,rosa,yang,palom,porom,pcecil,cid,arydia,edge,golbez"

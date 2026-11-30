@@ -14,8 +14,8 @@ remain stable.
 | Item | Value |
 |---|---|
 | ROM | `golbez_exact_playable.sfc` |
-| SHA-1 | `595d8bc24ca664e34921bc837e272f87dc3e3f6f` |
-| SHA-256 | `746f764de6270b8a3c0a2cd9fe587aff6e500ec9bfa940d5dd6f6e79264b5d6e` |
+| SHA-1 | `2c7c52702270ee10ace0a6623895c51326ae73f8` |
+| SHA-256 | `eeced1da6a83a75b539b231462addedcfba38e3c0c307634bae708449c78d541` |
 | Flags | `Onone Kmain Pnone Crelaxed/only:cecil,golbez/Cstart:golbez Tvanilla Svanilla Bvanilla Evanilla Gnone/-vanilla:fashion` |
 | Quickstart | yes |
 | Verifier | `python3 verify_golbez_lock.py` |
@@ -77,6 +77,34 @@ incomplete base kit:
 
 Do not restore the old Wizard Hat / Sorcerer Robe / Diamond Ring / Abyss starter
 set.
+
+## Void and Abyss equipment
+
+The following equipment replaces the listed old item IDs. All entries are
+rewritten names/attributes, not aliases.
+
+### Void set
+
+| Item | ID | Tier | Price | DEF | MDEF | MEVA | Bonus |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Void Helm | `0x71` | 4 | 10,000 | 9 | 4 | 2 | +WIS |
+| Void Armor | `0x8E` | 4 | 25,000 | 16 | 6 | 2 | +STR |
+| Void Gauntlet | `0xA1` | 4 | 8,000 | 7 | 3 | 2 | +WIS |
+| Void Sword | `0x3D` | 6 | 80,000 | ATK 110 | HIT 95 | — | — |
+
+### Abyss set
+
+| Item | ID | Tier | Price | DEF | MDEF | MEVA | Bonus |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Abyss Helm | `0x6D` | 5 | 35,000 | 12 | 8 | 5 | +WIS |
+| Abyss Armor | `0x8F` | 5 | 65,000 | 25 | 10 | 6 | +STR |
+| Abyss Gauntlet | `0xA9` | 5 | 25,000 | 10 | 7 | 4 | +WIS |
+| Abyss Sword | `0x20` | 8 | 190,000 | ATK 160 | HIT 99 | — | +STR |
+
+All eight items are dark-element equipment, use the shared dark-knight equip
+chart, and are equippable by DK Cecil and Golbez. Old item IDs replaced:
+Paladin Helm, Iron Helm, Leather Armor, Gaea Robe, Silver Gauntlet, Silver
+Ring, Silver Sword, Ancient Sword.
 
 ## Non-blob Golbez patches
 
@@ -161,7 +189,7 @@ Expected:
 ```text
 PASS: reference blobs match LOCKED_MANIFEST.json
 PASS: <rom> contains every locked Golbez region
-PASS: exact reference build sha1 595d8bc24ca664e34921bc837e272f87dc3e3f6f
+PASS: exact reference build sha1 2c7c52702270ee10ace0a6623895c51326ae73f8
 ```
 
 ## Change protocol
