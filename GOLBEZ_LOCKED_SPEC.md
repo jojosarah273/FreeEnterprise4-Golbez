@@ -14,8 +14,8 @@ remain stable.
 | Item | Value |
 |---|---|
 | ROM | `golbez_exact_playable.sfc` |
-| SHA-1 | `93468d1e8463dd87040fd3269895b90030429782` |
-| SHA-256 | `3dc68665b832d78cfaaa3a0625a212da7ac8d746cce9f6979af7132fb70433c5` |
+| SHA-1 | `806571d6389d3f1268b198c5c258691e1cb28a29` |
+| SHA-256 | `0a046a21b01e2647e19489da737b87dcaea36edb239953a94efc720691646699` |
 | Flags | `Onone Kmain Pnone Crelaxed/only:cecil,golbez/Cstart:golbez Tvanilla Svanilla Bvanilla Evanilla Gnone/-vanilla:fashion` |
 | Quickstart | yes |
 | Verifier | `python3 verify_golbez_lock.py` |
@@ -165,6 +165,7 @@ These are contained in the locked blobs:
 
 - `charitem_G.bin` (`0x79070:0x7AC00`) includes attack/item properties, item misc data, character/class names, character props, and equipment data.
 - `spells_G.bin` (`0x7C700:0x7C920`) includes learned and initial spell lists.
+- Golbez's scripted starting black magic includes Warp; learned spells are Psych 32, Drain 35, Quake 42, Meteo 55, Nuke 60.
 
 Do not hand-edit individual values; replace the whole locked blob only through a verified manifest update.
 
@@ -192,7 +193,7 @@ Expected:
 ```text
 PASS: reference blobs match LOCKED_MANIFEST.json
 PASS: <rom> contains every locked Golbez region
-PASS: exact reference build sha1 93468d1e8463dd87040fd3269895b90030429782
+PASS: exact reference build sha1 806571d6389d3f1268b198c5c258691e1cb28a29
 ```
 
 ## Change protocol
