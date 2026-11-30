@@ -14,8 +14,8 @@ Golbez fork of FreeEnterprise4.
 
 `golbez_exact_playable.sfc`
 
-- SHA-1: `ed0df8410944521947e4c3ef9f87ef387930dd15`
-- SHA-256: `cad902ad90aa987dc69ea8dae5955083aee81e3011d6c6b44f6928c4afbd52e5`
+- SHA-1: `c58a2203be0308063a5c7a74d488c9b948f00336`
+- SHA-256: `ed0f45e7984071ea2762722b4fa359c90fe00eafd0279813c6cb7ebe79604c0d`
 - Quickstart, playable Golbez.
 
 ## Verify

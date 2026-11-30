@@ -118,6 +118,13 @@
         255
       ],
       "purpose": "actor 0x13 dynamic field sprite -> job 0x0D (locked Golbez sheet)"
+    },
+    "player_palette_pcecil": {
+      "address": 701187,
+      "data": [
+        0
+      ],
+      "purpose": "Paladin Cecil (job 0x09) uses the closest existing character palette: pc0"
     }
   }
 }
