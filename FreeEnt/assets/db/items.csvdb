@@ -21,9 +21,9 @@ code,const,name,spoilername,category,subtype,j,flag,tier,shopoverride,price,thro
 0x13,#item.Lunar,[staff]Lunar,Lunar Staff,weapon,staff,,,5,,30000,,,,,"crydia,tellah,rosa,porom"
 0x14,#item.LifeStaff,[staff]Life,Life Staff,weapon,staff,,,6,,50000,,,,,"crydia,tellah,rosa,porom"
 0x15,#item.Silence,[staff]Silence,Silence Staff,weapon,staff,,,5,,30000,,,,,"crydia,tellah,rosa,porom"
-0x16,#item.ShadowSword,[darksword]Shadow,Shadow Sword,weapon,darksword,,,1,,700,,yes,,,dkcecil,golbez
-0x17,#item.DarknessSword,[darksword]Darkness,Darkness Sword,weapon,darksword,,,1,,1200,,yes,,,dkcecil,golbez
-0x18,#item.BlackSword,[darksword]Black,Black Sword,weapon,darksword,,,3,,3000,,yes,,,dkcecil,golbez
+0x16,#item.ShadowSword,[darksword]Shadow,Shadow Sword,weapon,darksword,,,1,,700,,yes,,,"dkcecil,golbez"
+0x17,#item.DarknessSword,[darksword]Darkness,Darkness Sword,weapon,darksword,,,1,,1200,,yes,,,"dkcecil,golbez"
+0x18,#item.BlackSword,[darksword]Black,Black Sword,weapon,darksword,,,3,,3000,,yes,,,"dkcecil,golbez"
 0x19,#item.Legend,[lightsword]Legend,Legend Sword,weapon,lightsword,,K,,,,,yes,,,pcecil
 0x1A,#item.Light,[lightsword]Light,Light Sword,weapon,lightsword,,,5,,66000,yes,yes,,,pcecil
 0x1B,#item.Excalibur,[lightsword]Excalbur,Excalibur,weapon,lightsword,,,8,,190000,yes,yes,,,pcecil
@@ -97,7 +97,7 @@ code,const,name,spoilername,category,subtype,j,flag,tier,shopoverride,price,thro
 0x5F,#item.ArtemisArrow,[arrow]Artemis,Artemis Arrows,weapon,arrow,,,7,,500,,,yes,,"crydia,edward,rosa,palom,porom,pcecil,cid,arydia"
 0x60,#item.NoArmor,,,,,,D,,,,,,,,
 0x61,#item.IronShield,[shield]Iron,Iron Shield,armor,shield,,,1,,100,,yes,,,"kain,pcecil,cid"
-0x62,#item.ShadowShield,[shield]Shadow,Shadow Shield,armor,shield,,,1,,200,,yes,,,dkcecil,golbez
+0x62,#item.ShadowShield,[shield]Shadow,Shadow Shield,armor,shield,,,1,,200,,yes,,,"dkcecil,golbez"
 0x63,#item.BlackShield,[shield]Black,Black Shield,armor,shield,,,1,,400,,yes,,,dkcecil
 0x64,#item.PaladinShield,[shield]Paladin,Paladin Shield,armor,shield,,,1,,700,,yes,,,pcecil
 0x65,#item.SilverShield,[shield]Silver,Silver Shield,armor,shield,,,1,,1000,,yes,,,"kain,pcecil,cid"
@@ -109,8 +109,8 @@ code,const,name,spoilername,category,subtype,j,flag,tier,shopoverride,price,thro
 0x6B,#item.DragoonShield,[shield]Dragoon,Dragoon Shield,armor,shield,,,4,,25000,,,,,"kain,pcecil,cid"
 0x6C,#item.CrystalShield,[shield]Crystal,Crystal Shield,armor,shield,,,5,,35000,,,,,pcecil
 0x6D,#item.AbyssHelm,[helmet]Abyss,Abyss Helm,armor,helmet,,,5,,35000,,yes,,,"dkcecil,golbez"
-0x6E,#item.ShadowHelm,[helmet]Shadow,Shadow Helm,armor,helmet,,,1,,360,,yes,,,dkcecil,golbez
-0x6F,#item.DarknessHelm,[helmet]Darkness,Darkness Helm,armor,helmet,,,1,,640,,yes,,,dkcecil,golbez
+0x6E,#item.ShadowHelm,[helmet]Shadow,Shadow Helm,armor,helmet,,,1,,360,,yes,,,"dkcecil,golbez"
+0x6F,#item.DarknessHelm,[helmet]Darkness,Darkness Helm,armor,helmet,,,1,,640,,yes,,,"dkcecil,golbez"
 0x70,#item.BlackHelm,[helmet]Black,Black Helm,armor,helmet,,,1,,980,,yes,,,dkcecil
 0x71,#item.VoidHelm,[helmet]Void,Void Helm,armor,helmet,,,4,,10000,,yes,,,"dkcecil,golbez"
 0x72,#item.SilverHelm,[helmet]Silver,Silver Helm,armor,helmet,,,2,,3000,,yes,,,"kain,pcecil,cid"
@@ -129,8 +129,8 @@ code,const,name,spoilername,category,subtype,j,flag,tier,shopoverride,price,thro
 0x7F,#item.NinjaHelm,[helmet]Ninja,Ninja Mask,armor,hat,,,5,,25000,,,,,"kain,crydia,tellah,edward,rosa,yang,palom,porom,pcecil,cid,arydia,edge,golbez"
 0x80,#item.Glass,[helmet]Glass,Glass Mask,armor,hat,,,6,,45000,,,,,"kain,crydia,tellah,edward,rosa,yang,palom,porom,pcecil,cid,arydia,edge,golbez"
 0x81,#item.IronArmor,[armor]Iron,Iron Armor,armor,armor,,,1,,600,,yes,,,"kain,pcecil,cid"
-0x82,#item.ShadowArmor,[armor]Shadow,Shadow Armor,armor,armor,,,1,,1100,,yes,,,dkcecil,golbez
-0x83,#item.DarknessArmor,[armor]Darkness,Darkness Armor,armor,armor,,,1,,2000,,yes,,,dkcecil,golbez
+0x82,#item.ShadowArmor,[armor]Shadow,Shadow Armor,armor,armor,,,1,,1100,,yes,,,"dkcecil,golbez"
+0x83,#item.DarknessArmor,[armor]Darkness,Darkness Armor,armor,armor,,,1,,2000,,yes,,,"dkcecil,golbez"
 0x84,#item.BlackArmor,[armor]Black,Black Armor,armor,armor,,,2,,3000,,yes,,,dkcecil
 0x85,#item.PaladinArmor,[armor]Paladin,Paladin Armor,armor,armor,,,1,,8000,,yes,,,pcecil
 0x86,#item.SilverArmor,[armor]Silver,Silver Armor,armor,armor,,,2,,17000,,yes,,,"kain,pcecil,cid"
@@ -156,8 +156,8 @@ code,const,name,spoilername,category,subtype,j,flag,tier,shopoverride,price,thro
 0x9A,#item.AdamantArmor,[armor]Adamant,Adamant Armor,armor,armor,,,8,,500000,,,,,"kain,crydia,tellah,edward,rosa,yang,palom,porom,pcecil,cid,arydia,edge,golbez"
 0x9B,#item.NinjaArmor,[shirt]Ninja,Ninja Shirt,armor,robe,,,5,,50000,,,,,edge
 0x9C,#item.IronGauntlet,[gauntlet]Iron,Iron Gauntlet,armor,gauntlet,,,1,,130,,yes,,,"kain,pcecil,cid,edge"
-0x9D,#item.ShadowGauntlet,[gauntlet]Shadow,Shadow Gauntlet,armor,gauntlet,,,1,,260,,yes,,,dkcecil,golbez
-0x9E,#item.DarknessGauntlet,[gauntlet]Darkness,Darkness Gauntlet,armor,gauntlet,,,1,,520,,yes,,,dkcecil,golbez
+0x9D,#item.ShadowGauntlet,[gauntlet]Shadow,Shadow Gauntlet,armor,gauntlet,,,1,,260,,yes,,,"dkcecil,golbez"
+0x9E,#item.DarknessGauntlet,[gauntlet]Darkness,Darkness Gauntlet,armor,gauntlet,,,1,,520,,yes,,,"dkcecil,golbez"
 0x9F,#item.BlackGauntlet,[gauntlet]Black,Black Gauntlet,armor,gauntlet,,,1,,800,,yes,,,dkcecil
 0xA0,#item.PaladinGauntlet,[gauntlet]Paladin,Paladin Gauntlet,armor,gauntlet,,,1,,3000,,yes,,,pcecil
 0xA1,#item.VoidGauntlet,[gauntlet]Void,Void Gauntlet,armor,gauntlet,,,4,,8000,,yes,,,"dkcecil,golbez"
